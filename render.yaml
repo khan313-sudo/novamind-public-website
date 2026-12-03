@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: novamind-public-website
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    autoDeploy: true
