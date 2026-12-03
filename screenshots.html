@@ -39,16 +39,16 @@
         <article class="nm-evidence-card">
           <span class="nm-evidence-label">MODEL EXPERIMENT</span>
           <h2>NovaMind 0.2 baseline</h2>
-          <p>A small CPU-only model was trained from scratch in an isolated checkpoint folder. Text generation ran, but the sample remained incoherent.</p>
+          <p>A small CPU-only model was trained from scratch in an isolated checkpoint folder for a controlled 3,000-step run. Tests on question-answering, coding, and story prompts still produced incoherent text.</p>
           <span class="nm-evidence-state">Experimental · not ready</span>
         </article>
       </div>
       <div class="nm-notice-panel">
         <h2>What the experiment actually tells us</h2>
         <ul class="nm-status-list">
-          <li><span>Training</span> A small training run produced a checkpoint at step 300.</li>
-          <li><span>Validation</span> The saved run recorded a validation loss of approximately 3.51. This number alone does not prove useful answers.</li>
-          <li><span>Generation</span> A short generation test produced repetitive, incoherent text.</li>
+          <li><span>Training</span> A 3,000-step run completed. The best saved checkpoint was captured at step 1,200.</li>
+          <li><span>Validation</span> The best saved validation loss was 3.3968; the final-step validation loss was 3.4276. Loss values alone do not prove useful answers.</li>
+          <li><span>Generation</span> Three generation tests (question answering, Python functions, and a short story) produced repetitive, incoherent text.</li>
           <li><span>Public chat</span> No working public NovaMind AI chat service is available on this website.</li>
         </ul>
         <p>The experimental checkpoint is kept separate from existing checkpoints. Further training needs controlled, single-process runs and repeated quality tests before any model is presented as useful.</p>
