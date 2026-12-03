@@ -1,0 +1,12 @@
+# Keep local and private files out of this public website repository
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pt
+*.pth
+*.ckpt
+dataset*/
+checkpoints*/
