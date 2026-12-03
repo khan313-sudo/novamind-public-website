@@ -1,0 +1,6 @@
+document.querySelectorAll("[data-year]").forEach(el => el.textContent = new Date().getFullYear());
+const toggle = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".nav");
+if (toggle && nav) toggle.addEventListener("click", () => { nav.classList.toggle("open"); toggle.setAttribute("aria-expanded", nav.classList.contains("open") ? "true" : "false"); });
+const form = document.getElementById("feedback-form");
+if (form) form.addEventListener("submit", event => { event.preventDefault(); const name = document.getElementById("name").value.trim(); const kind = document.getElementById("kind").value; const message = document.getElementById("message").value.trim(); const email = "REPLACE-WITH-PROJECT-EMAIL@example.com"; const subject = encodeURIComponent("NovaMind website feedback: " + kind); const body = encodeURIComponent("Name: " + (name || "Not provided") + "\nType: " + kind + "\n\n" + message); document.getElementById("form-status").textContent = "Opening your email app. Replace the placeholder project email in assets/script.js before launch."; window.location.href = "mailto:" + email + "?subject=" + subject + "&body=" + body; });
