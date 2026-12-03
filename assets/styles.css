@@ -196,3 +196,7 @@ body:not(.home-redesign) code{color:#d4d4d8;background:#19191d;border:1px solid 
 .nm-real-status-tag.warning{border-color:#fbbf2433;color:#fcd34d}
 .nm-real-status-disclaimer{padding:13px 22px;margin:0;border-top:1px solid #ffffff12;color:#777780;font-size:.64rem;line-height:1.7}
 @media(max-width:700px){.nm-real-status-board{margin-top:40px}.nm-real-status-head{align-items:flex-start;flex-direction:column;padding:20px}.nm-real-status-grid{grid-template-columns:1fr}.nm-real-status-grid article{border-right:0;border-bottom:1px solid #ffffff12;padding:19px 20px}.nm-real-status-grid article:last-child{border-bottom:0}.nm-real-status-grid p{min-height:0}.nm-real-status-disclaimer{padding:13px 20px}}
+
+/* Four evidence cards use a balanced two-column layout */
+.nm-evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:680px){.nm-evidence-grid{grid-template-columns:1fr}}
